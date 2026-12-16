@@ -1,7 +1,7 @@
 import mongoose from 'mongoose';
+import { SERVICE_ENVIRONMENTS, SERVICE_STATUSES } from '../constants.js';
 
-export const SERVICE_ENVIRONMENTS = ['prod', 'staging', 'dev'];
-export const SERVICE_STATUSES = ['healthy', 'degraded', 'down'];
+export { SERVICE_ENVIRONMENTS, SERVICE_STATUSES };
 
 const serviceSchema = new mongoose.Schema(
   {

@@ -1,7 +1,7 @@
 import mongoose from 'mongoose';
+import { INCIDENT_SEVERITIES, INCIDENT_STATUSES } from '../constants.js';
 
-export const INCIDENT_SEVERITIES = ['P1', 'P2', 'P3'];
-export const INCIDENT_STATUSES = ['open', 'investigating', 'resolved'];
+export { INCIDENT_SEVERITIES, INCIDENT_STATUSES };
 
 const incidentSchema = new mongoose.Schema(
   {

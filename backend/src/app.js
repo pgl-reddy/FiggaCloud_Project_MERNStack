@@ -2,6 +2,9 @@ import express from 'express';
 import cors from 'cors';
 import mongoose from 'mongoose';
 import { errorHandler, notFoundHandler } from './middleware/errorHandler.js';
+import { servicesRouter } from './routes/services.js';
+import { incidentsRouter } from './routes/incidents.js';
+import { seedRouter } from './routes/seed.js';
 
 /**
  * Create and configure the Express application instance.
@@ -27,7 +30,9 @@ export function createApp({ corsOrigin = '*' } = {}) {
     });
   });
 
-  // TODO (Block 2 via CodeZero): Mount /api/services and /api/incidents routes here
+  app.use('/api/services', servicesRouter);
+  app.use('/api/incidents', incidentsRouter);
+  app.use('/api/seed', seedRouter);
 
   app.use(notFoundHandler);
   app.use(errorHandler);
