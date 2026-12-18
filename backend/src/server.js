@@ -8,7 +8,7 @@ const CORS_ORIGIN = process.env.CORS_ORIGIN || 'http://localhost:5173';
 
 async function startServer() {
   await connectDatabase(MONGODB_URI);
-  console.log(`[DB] Connected to ${MONGODB_URI}`);
+  console.log('[DB] Connected to MongoDB');
 
   const app = createApp({ corsOrigin: CORS_ORIGIN });
   app.listen(PORT, () => {
