@@ -88,13 +88,10 @@ FriggaCloud/
 
 ## 7. Screenshots or Short Demonstration
 > TODO before submitting:
-> - Add screenshot of the running PulseMap dashboard (`http://localhost:5173`) showing the Service Registry, Blast Radius Inspector, and Incident Log.
+![alt text](image.png)
 > - Add screenshot of the **CodeZero: Graph** view in VS Code.
 
-## 8. AI Development Experience (CodeZero / Code0)
-> TODO: Replace with your real experience after inspecting/reviewing the repo in CodeZero (`frigga.code0`) in VS Code (e.g., signing into Frigga, indexing the Git repository, opening Code Graph / Git Tree, and running CodeZero Chat reviews with OpenRouter or Claude Code).
-
-## 9. Specific Tasks Using CodeZero (3–5 Activities)
+## 8. Specific Tasks Using CodeZero (3–5 Activities)
 > TODO: Complete these 3–4 quick checks in CodeZero (`frigga.code0`) and write down what you actually observed for each:
 1. **Task 1 – Repository Indexing & Code Graph Inspection:** *(How CodeZero helped visualize `backend/src/` and `frontend/src/` dependencies, what you verified against the actual files, and the outcome.)*
 2. **Task 2 – Blast Radius Edge-Case Review (Bug Hunter / Chat):** *(How CodeZero reviewed `backend/src/utils/blastRadius.js` for cyclic graphs/diamond DAGs, what you verified via `npm test`, and the outcome.)*
