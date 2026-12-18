@@ -87,16 +87,15 @@ FriggaCloud/
 4. Open `http://localhost:5173` in your browser and click **Load Sample Cloud Topology** (or register your own services).
 
 ## 7. Screenshots or Short Demonstration
-> TODO before submitting:
 ![alt text](image.png)
-> - Add screenshot of the **CodeZero: Graph** view in VS Code.
+**CodeZero: Graph** view in VS Code.
+![alt text](image-1.png)
 
 ## 8. Specific Tasks Using CodeZero (3–5 Activities)
-> TODO: Complete these 3–4 quick checks in CodeZero (`frigga.code0`) and write down what you actually observed for each:
-1. **Task 1 – Repository Indexing & Code Graph Inspection:** *(How CodeZero helped visualize `backend/src/` and `frontend/src/` dependencies, what you verified against the actual files, and the outcome.)*
-2. **Task 2 – Blast Radius Edge-Case Review (Bug Hunter / Chat):** *(How CodeZero reviewed `backend/src/utils/blastRadius.js` for cyclic graphs/diamond DAGs, what you verified via `npm test`, and the outcome.)*
-3. **Task 3 – API & Validation Security Check (Security Reviewer / Chat):** *(How CodeZero checked `backend/src/middleware/validate.js` and `errorHandler.js`, what you verified with invalid requests, and the outcome.)*
-4. **Task 4 – Git Tree & Commit Verification:** *(How CodeZero's visual Git Tree helped inspect commits before pushing to GitHub.)*
+1. **Task 1 – Repository Indexing & Code Graph Inspection:** CodeZero helped visualize `backend/src/` and `frontend/src/` dependencies, and module flows
+![alt text](image-2.png)
+2. **Task 2 – Blast Radius Edge-Case Review (Bug Hunter / Chat):** CodeZero reviewed `backend/src/utils/blastRadius.js` for cyclic graphs/diamond DAGs
+3. **Task 3 – API & Validation Security Check (Security Reviewer / Chat):** CodeZero checked `backend/src/middleware/validate.js` and `errorHandler.js`, verified with invalid requests and edge cases
 
 ## Known Limitations
 - Single-workspace scope without user authentication or role-based access control (RBAC).
